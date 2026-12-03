@@ -1,47 +1,28 @@
-# Aaditya Raj — Learning Roadmap
+# Structured B.Tech Learning Roadmap (2026–2030)
 
-**Programme:** B.Tech. Computer Science (Robotics and AI)  
-**University:** K.R. Mangalam University
+**Student:** Aaditya Raj  
+**Program:** B.Tech. Computer Science & Engineering (Robotics & AI)  
+**Institution:** K.R. Mangalam University  
 
-This roadmap is a learning plan. Update the status and add links to evidence as each milestone is completed.
+---
 
-## Phase 1 — Developer foundations
-- [ ] Python variables, data types, input/output, conditionals, loops
-- [ ] Functions, modules, exceptions, and file handling
-- [ ] Linux navigation, files, permissions, and system commands
-- [ ] Bash variables, conditions, loops, and simple automation
-- [ ] Git add/commit/push, branches, and GitHub repositories
-- [ ] Markdown and clear project documentation
+## Semester 1 (Current — Foundations)
+- **Operating Systems & Shell:** Linux command-line administration (WSL2/Ubuntu), file permissions, and Bash automation scripts.
+- **Version Control:** Git workflows, branching, commits, and collaborative hosting on GitHub.
+- **Programming & Web:** Core Python (REST API integration, JSON parsing), C++ fundamentals, and HTML/CSS/JS prototyping.
+- **Hardware Prototyping:** Arduino Uno, ultrasonic/IR sensors, servo actuators, and embedded circuit design.
 
-**Evidence:** lab files, command screenshots, scripts, and Git commit history.
+## Semester 2 (Core Programming & Data Structures)
+- **Data Structures & Algorithms:** Arrays, linked lists, stacks, queues, trees, sorting, and algorithmic complexity in C++/Python.
+- **Object-Oriented Programming:** Classes, inheritance, polymorphism, and modular software design.
+- **Embedded Systems:** Interfacing microcontrollers with wireless modules (Bluetooth/Wi-Fi) and battery management systems.
 
-## Phase 2 — Core computer science
-- [ ] C++ syntax, functions, arrays, pointers, and classes
-- [ ] Data structures and algorithms
-- [ ] Discrete mathematics and problem-solving practice
-- [ ] Debugging and writing testable code
+## Semesters 3–4 (AI & Robotics Core)
+- **Artificial Intelligence & Machine Learning:** Supervised/unsupervised learning, NumPy, Pandas, Scikit-Learn, and neural network basics.
+- **Robotics Operating System (ROS):** Sensor fusion, kinematics, simulation environments, and autonomous navigation.
+- **Computer Vision:** OpenCV image processing and real-time object detection.
 
-**Evidence:** small, well-documented C++ projects.
-
-## Phase 3 — Robotics foundations
-- [ ] Digital electronics and basic circuits
-- [ ] Sensors, actuators, and microcontrollers
-- [ ] Coordinate systems and robot kinematics
-- [ ] Introductory ROS concepts and simulation
-
-**Evidence:** circuit simulations, robotics exercises, and project demos.
-
-## Phase 4 — AI and intelligent systems
-- [ ] Python data tools and basic statistics
-- [ ] Machine learning fundamentals
-- [ ] Computer vision introduction
-- [ ] Responsible and safe AI practices
-
-**Evidence:** beginner notebooks and reproducible projects.
-
-## Phase 5 — Build a strong portfolio
-- [ ] Finish and document team projects
-- [ ] Write project READMEs with setup and usage instructions
-- [ ] Add screenshots, demos, and honest contribution notes
-- [ ] Keep GitHub and LinkedIn profiles up to date
-- [ ] Review and refresh this roadmap each semester
+## Semesters 5–8 (Specialization & Industry Readiness)
+- **Autonomous Systems & Deep Learning:** Edge AI deployment, reinforcement learning, and multi-sensor robotics integration.
+- **Industry Certifications & Internships:** Complete IBM and Microsoft certification tracks, open-source contributions, and summer engineering internships.
+- **Final Year Capstone:** Design, build, and publish an end-to-end intelligent robotics system.
