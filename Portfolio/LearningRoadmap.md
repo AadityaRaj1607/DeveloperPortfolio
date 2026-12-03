@@ -1,10 +1,8 @@
-# Six-Semester Technical Learning Roadmap
+# Six-Semester Learning Roadmap — Aaditya Raj
 
-**Name:** Aaditya Raj  
-**Programme:** B.Tech. Computer Science & Engineering (Robotics & AI)  
-**Institution:** K.R. Mangalam University  
-
----
+=================================================================
+K.R. MANGALAM UNIVERSITY | B.Tech CSE (Robotics & AI) | LEARNING ROADMAP
+=================================================================
 
 ## Step 1: Starting Proficiency Assessment (Scale 1–4)
 *(1 = No knowledge, 2 = Beginner, 3 = Intermediate, 4 = Advanced)*
@@ -17,17 +15,67 @@
 - **Web Dev:** 2 (Beginner)
 
 **Chosen Primary Specialisation Track (Semester 5 Onwards):**  
-**Track B — Data Science & AI / ML** (Python + Stats + ML frameworks, integrated with Robotics)
+**Track B — Data Science & AI / ML** (Python + Stats + ML frameworks)
 
----
+=================================================================
+SIX-SEMESTER LEARNING ROADMAP
+=================================================================
 
-## Six-Semester Learning Roadmap
+### SEMESTER 1 (Current) — FOUNDATIONS
+-----------------------------------------------------------------
+- **Core Skills:** Python basics, Linux terminal, Git/GitHub, binary number systems
+- **Projects:** CSE103 Lab Portfolio (`DeveloperPortfolio`), GitHub profile README, Arduino robotics prototypes
+- **Certifications:** HackerRank Python (Basic) — attempt before Semester 2 begins
+- **Platforms:** HackerRank (30+ problems), freeCodeCamp intro LABs
+- **Weekly Habit:** 2–3 hours of self-study beyond scheduled lab hours
 
-| Semester | Target Skills | Project Milestone | Certification / Career Target |
-| :--- | :--- | :--- | :--- |
-| **Semester 1 (Current)** | Linux command-line (WSL2/Ubuntu), Bash scripting, Git/GitHub workflows, Python REST APIs, Markdown | Publish `DeveloperPortfolio` capstone repository & build Arduino sensor prototypes (EV Charging Station & Fire Fighting Rover) | Set up professional GitHub & LinkedIn profiles; complete IBM & Microsoft foundation modules |
-| **Semester 2** | Data Structures & Algorithms (arrays, linked lists, stacks, queues, trees) in C++ & Python; OOP | Solve 100+ DSA problems and build a modular C++/Python simulation project | Complete introductory DSA certification and participate in university hackathons |
-| **Semester 3** | Relational databases (SQL), DBMS fundamentals, advanced algorithms, Robot Operating System (ROS) basics | Build a database-backed Python app and simulate autonomous sensor navigation in ROS | Earn SQL/Database certification and contribute to beginner open-source GitHub issues |
-| **Semester 4** | Probability & statistics for ML, NumPy, Pandas, Scikit-Learn, supervised/unsupervised ML, OpenCV basics | Build an end-to-end ML predictive model and a real-time OpenCV object-tracking prototype | Complete IBM/Microsoft AI & ML foundational credentials; prepare summer internship resume |
-| **Semester 5 (Track B)** | Deep learning (PyTorch/TensorFlow), neural networks, computer vision pipelines, edge-AI deployment | Deploy a vision-guided autonomous robotics or AI inference project on GitHub | Complete specialized AI/ML certification and apply for technical summer internships |
-| **Semester 6** | MLOps, model optimization, system design fundamentals, full-stack AI model deployment (APIs + web UI) | Deliver a production-ready AI/Robotics capstone system with full technical documentation | Secure a software/AI engineering internship and finalize placement portfolio |
+### SEMESTER 2 — CORE COMPUTER SCIENCE
+-----------------------------------------------------------------
+- **Core Skills:** Data Structures: arrays, linked lists, stacks, queues, trees
+- **Languages:** Python OOP (classes, inheritance, file I/O), C++ basics
+- **Projects:** DSA Implementation Repository — code at least 5 data structures from scratch with README
+- **Certifications:** NPTEL 'Introduction to Programming in Python' (if offered)
+- **Platforms:** LeetCode Easy (50 problems target), GeeksForGeeks DSA track
+
+### SEMESTER 3 — INTERMEDIATE
+-----------------------------------------------------------------
+- **Core Skills:** Databases (MySQL, SQL joins, indexes), Web basics (HTML + CSS + JavaScript)
+- **Theory:** DBMS, Computer Networks, Operating Systems concepts
+- **Projects:** Student Record Management System (Python + MySQL)
+- **Certifications:** Google IT Support Certificate (Coursera — free to audit)
+- **Platforms:** HackerRank SQL track, freeCodeCamp Responsive Web Design cert
+
+### SEMESTER 4 — INTERMEDIATE-ADVANCED
+-----------------------------------------------------------------
+- **Core Skills:** Web framework (Flask or Django), REST API development
+- **Theory:** Design & Analysis of Algorithms, Software Engineering
+- **Projects:** Full-stack mini-project: e.g. Task Manager App (Flask + SQLite + HTML/CSS)
+- **Certifications:** AWS Cloud Practitioner Essentials (free on AWS Skill Builder)
+- **Platforms:** LeetCode Medium (30 problems target), HackerRank Problem Solving
+
+### SEMESTER 5 — SPECIALISATION (Track B: Data Science & AI / ML)
+-----------------------------------------------------------------
+- **Core Skills:** NumPy, Pandas, Scikit-learn, Kaggle competitions, Jupyter Notebook
+- **Projects:** 2 AI/ML & Robotics specialisation projects with live demo and full documentation
+- **Internship:** Target a 2-month summer internship (start applying and networking in Semester 4)
+- **Certifications:** TensorFlow Developer Certificate & IBM/Microsoft AI credentials
+
+### SEMESTER 6 — INDUSTRY READY
+-----------------------------------------------------------------
+- **Capstone:** Major team project (3–4 members) with industry or faculty mentor
+- **Resume:** 2-page version: 3+ projects, 1 internship, key certifications
+- **Portfolio:** GitHub: 5+ pinned repos | LinkedIn: 300+ connections
+- **Placement:** Campus drives begin — target AI/Robotics & software companies matched to specialisation
+- **DSA:** LeetCode 100+ problems (Easy + Medium mix), mock interviews
+- **Goal:** Placement offer or confirmed off-campus opportunity before graduation
+
+=================================================================
+KEY MILESTONES TIMELINE
+=================================================================
+
+- **End of Sem 1 :** GitHub profile live, HackerRank Python Basic cert, 1 lab repo (`DeveloperPortfolio`)
+- **End of Sem 2 :** 50 LeetCode Easy solved, 1 DSA project, Python OOP confident
+- **End of Sem 3 :** Full web presence, SQL cert, 1 database project
+- **End of Sem 4 :** First internship application sent, AWS cert, 1 full-stack project
+- **End of Sem 5 :** Internship complete, 2 specialisation projects, portfolio polished
+- **End of Sem 6 :** Placement secured or strong offers in hand
